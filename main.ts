@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const line =
-  "I've survived your pocket, your toilet, and 4,000 identical sunset photos, but one more 'quick scroll' at 2% battery and I'm telling everyone what you searched at 2 a.m.";
+  "You took 47 selfies, deleted 46, posted the blurriest, then Googled 'am I photogenic?' — charge me before 2% or I'm showing everyone your 2 a.m. searches.";
 
 const targets = ["/output/entry.txt", "entry.txt"];
 for (const target of targets) {
