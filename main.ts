@@ -1,8 +1,10 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
+const threat = " — charge me before 2% or I'm showing everyone your 2 a.m. searches.";
+
 const line =
-  "You took 47 selfies, deleted 46, posted the blurriest, then Googled 'am I photogenic?' — charge me before 2% or I'm showing everyone your 2 a.m. searches.";
+  "You took 47 selfies, deleted 46, posted the blurriest, then asked if you're photogenic. I have receipts" + threat;
 
 const targets = ["/output/entry.txt", "entry.txt"];
 for (const target of targets) {
